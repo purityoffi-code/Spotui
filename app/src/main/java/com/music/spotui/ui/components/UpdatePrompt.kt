@@ -42,7 +42,7 @@ import kotlinx.coroutines.delay
  * Expiry is inclusive: the app is blocked on EXPIRY_DATE itself.
  */
 private const val APP_VERSION = "1.6.3"
-private const val EXPIRY_DATE = "2027-12-10"
+private const val EXPIRY_DATE = "2021-12-10"
 private const val UPDATE_URL = "https://appteka.store/profile/595244"
 
 private const val YOUTUBE_URL = "https://youtube.com/@hp_2.3?si=Q3H30k13eVWXW9M9"
@@ -216,8 +216,8 @@ fun SocialLinksPrompt() {
                     )
 
                     SocialLinkRow("▶  Subscribe on YouTube", YOUTUBE_URL)
-                    SocialLinkRow("◉  Visit Appteka Profile", APPTEKA_URL)
-                    SocialLinkRow("◎  Follow on Instagram", INSTAGRAM_URL)
+                    SocialLinkRow("◉   Visit Appteka Profile", APPTEKA_URL)
+                    SocialLinkRow("🅾  Follow on Instagram", INSTAGRAM_URL)
 
                     Spacer(modifier = Modifier.padding(top = 2.dp))
 
