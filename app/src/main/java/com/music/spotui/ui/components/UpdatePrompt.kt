@@ -43,7 +43,7 @@ import kotlinx.coroutines.delay
  */
 private const val APP_VERSION = "1.6.3"
 private const val EXPIRY_DATE = "2027-9-9"
-private const val UPDATE_URL = "https://purity-official.purityoffi.workers.dev/#download"
+private const val UPDATE_URL = "https://purity-official.purityoffi.workers.dev"
 
 private const val YOUTUBE_URL = "https://youtube.com/@hp_2.3?si=Q3H30k13eVWXW9M9"
 private const val APPTEKA_URL = "https://appteka.store/profile/595244"
